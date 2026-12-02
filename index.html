@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Кафе «Лимон» — домашня кухня в Дергачах</title>
+  <meta name="description" content="Кафе «Лимон» у Дергачах: домашня кухня, недорого, їжа навинос, банкети та дні народження. Сумський шлях, 188. Щодня 11:00–19:00.">
+  <meta name="theme-color" content="#FFD23F">
+  <meta property="og:title" content="Кафе «Лимон» — домашня кухня в Дергачах">
+  <meta property="og:description" content="Смачно, як удома. Недорого, навинос, банкети. Сумський шлях, 188.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍋</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== ШАПКА ===== -->
+  <header class="topbar" id="top">
+    <div class="container topbar__inner">
+      <a href="#top" class="logo" aria-label="Кафе «Лимон» — на початок">
+        <span class="logo__icon">🍋</span>
+        <span class="logo__text">Лимон</span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Головне меню">
+        <a href="#about">Про нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#events">Банкети</a>
+        <a href="#hours">Години</a>
+        <a href="#contacts">Контакти</a>
+      </nav>
+      <a href="tel:+380630552192" class="btn btn--primary btn--sm topbar__call">📞 <span>Подзвонити</span></a>
+      <button class="burger" id="burger" aria-label="Відкрити меню" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== ГОЛОВНИЙ ЕКРАН ===== -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="float float--1">🍋</span>
+        <span class="float float--2">🥟</span>
+        <span class="float float--3">🍲</span>
+        <span class="float float--4">🥞</span>
+      </div>
+      <div class="container hero__inner">
+        <span class="status" id="open-status">
+          <span class="status__dot"></span>
+          <span class="status__text">Щодня 11:00–19:00</span>
+        </span>
+        <h1 class="hero__title">Кафе <span class="hl">«Лимон»</span></h1>
+        <p class="hero__lead">Домашня кухня в Дергачах — смачно, ситно й недорого. Обідайте в нас, беріть навинос або святкуйте з рідними.</p>
+        <div class="hero__actions">
+          <a href="tel:+380630552192" class="btn btn--primary btn--lg">📞 Подзвонити</a>
+          <a href="viber://chat?number=%2B380630552192" class="btn btn--viber btn--lg">💬 Написати у Viber</a>
+        </div>
+        <ul class="chips">
+          <li>🏠 Домашня кухня</li>
+          <li>💸 Недорого</li>
+          <li>🥡 Навинос</li>
+          <li>🎉 Банкети</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== ПРО КАФЕ ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="eyebrow">Про нас</p>
+        <h2 class="section__title">Як удома, тільки готувати не треба</h2>
+        <p class="section__lead">«Лимон» — затишне кафе на Сумському шляху для всіх, хто любить просту й чесну їжу. Готуємо щодня зі свіжих продуктів за перевіреними домашніми рецептами: борщ, вареники, котлети, деруни — все, як у бабусі.</p>
+
+        <div class="features">
+          <article class="feature">
+            <div class="feature__icon">🍲</div>
+            <h3>Домашня кухня</h3>
+            <p>Готуємо щодня, без напівфабрикатів. Порції — щоб наїстися.</p>
+          </article>
+          <article class="feature">
+            <div class="feature__icon">💸</div>
+            <h3>Доступні ціни</h3>
+            <p>Повноцінний обід на одного — в середньому до 200 ₴.</p>
+          </article>
+          <article class="feature">
+            <div class="feature__icon">🥡</div>
+            <h3>Їжа навинос</h3>
+            <p>Подзвоніть заздалегідь — запакуємо й приготуємо до вашого приходу.</p>
+          </article>
+          <article class="feature">
+            <div class="feature__icon">🎂</div>
+            <h3>Свята та банкети</h3>
+            <p>Дні народження, поминальні обіди, корпоративи — під ключ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== МЕНЮ ===== -->
+    <section class="section section--tint" id="menu">
+      <div class="container">
+        <p class="eyebrow">Меню</p>
+        <h2 class="section__title">Що сьогодні на обід</h2>
+
+        <div class="tabs" role="tablist" aria-label="Категорії меню">
+          <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">Усе</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="soups">Перші страви</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="mains">Другі страви</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="salads">Салати</button>
+          <button class="tab" role="tab" aria-selected="false" data-filter="desserts">Десерти та напої</button>
+        </div>
+
+        <!--
+          УВАГА: ПРИКЛАДНІ ДАНІ.
+          Страви, вихід і ціни нижче вигадані для демонстрації.
+          Перед запуском замініть їх на актуальне меню кафе.
+        -->
+        <div class="menu-grid" id="menu-grid">
+          <article class="dish" data-cat="soups">
+            <div class="dish__emoji" style="--g1:#FFE3D6;--g2:#FFC2A8">🍲</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Борщ український</h3><span class="price">75 ₴</span></div>
+              <p>Зі сметаною та пампушкою з часником · 350 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="soups">
+            <div class="dish__emoji" style="--g1:#FFF4C2;--g2:#FFE27A">🍜</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Курячий суп з локшиною</h3><span class="price">65 ₴</span></div>
+              <p>Домашня локшина, зелень · 350 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="soups">
+            <div class="dish__emoji" style="--g1:#E3F5D6;--g2:#C3E8A8">🥬</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Зелений борщ</h3><span class="price">70 ₴</span></div>
+              <p>Щавель, яйце, сметана · 350 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="mains">
+            <div class="dish__emoji" style="--g1:#FFF4C2;--g2:#FFD96B">🥟</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Вареники з картоплею</h3><span class="price">80 ₴</span></div>
+              <p>Зі шкварками та смаженою цибулею · 250 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="mains">
+            <div class="dish__emoji" style="--g1:#FDE7EF;--g2:#F9C6D8">🍒</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Вареники з вишнею</h3><span class="price">90 ₴</span></div>
+              <p>Подаються зі сметаною · 250 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="mains">
+            <div class="dish__emoji" style="--g1:#FFE9D1;--g2:#FFCF99">🍗</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Котлета по-київськи</h3><span class="price">135 ₴</span></div>
+              <p>З вершковим маслом і зеленню · 200 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="mains">
+            <div class="dish__emoji" style="--g1:#F3E6D8;--g2:#E2C4A3">🍖</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Котлета домашня</h3><span class="price">70 ₴</span></div>
+              <p>Свинина та яловичина · 120 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="mains">
+            <div class="dish__emoji" style="--g1:#FFF4C2;--g2:#FFE27A">🥔</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Картопляне пюре</h3><span class="price">40 ₴</span></div>
+              <p>На молоці з вершковим маслом · 200 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="mains">
+            <div class="dish__emoji" style="--g1:#FFEAD1;--g2:#FFD29E">🥞</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Деруни зі сметаною</h3><span class="price">85 ₴</span></div>
+              <p>Хрусткі, з часником · 3 шт.</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="mains">
+            <div class="dish__emoji" style="--g1:#E8EFD8;--g2:#CFE0A8">🫑</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Голубці</h3><span class="price">95 ₴</span></div>
+              <p>З м'ясом і рисом у томатному соусі · 2 шт.</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="mains">
+            <div class="dish__emoji" style="--g1:#FFE3D6;--g2:#FFBFA0">🍝</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Макарони по-флотськи</h3><span class="price">85 ₴</span></div>
+              <p>З м'ясним фаршем і цибулею · 300 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="salads">
+            <div class="dish__emoji" style="--g1:#FDE2E4;--g2:#F7B9C0">🥗</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Олів'є</h3><span class="price">60 ₴</span></div>
+              <p>Класичний, з ковбасою · 150 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="salads">
+            <div class="dish__emoji" style="--g1:#E3F5D6;--g2:#BDE59F">🥒</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Овочевий салат</h3><span class="price">55 ₴</span></div>
+              <p>Помідори, огірки, олія або сметана · 150 г</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="desserts">
+            <div class="dish__emoji" style="--g1:#FFF8DC;--g2:#FFE9A3">🥮</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Сирники</h3><span class="price">90 ₴</span></div>
+              <p>Зі сметаною або варенням · 3 шт.</p>
+            </div>
+          </article>
+          <article class="dish" data-cat="desserts">
+            <div class="dish__emoji" style="--g1:#FDE7EF;--g2:#F5C2D4">🫙</div>
+            <div class="dish__body">
+              <div class="dish__head"><h3>Узвар / компот</h3><span class="price">30 ₴</span></div>
+              <p>Домашній, із сухофруктів · 300 мл</p>
+            </div>
+          </article>
+        </div>
+        <p class="note">Ціни та вихід страв уточнюйте за телефоном. Меню може змінюватися щодня.</p>
+      </div>
+    </section>
+
+    <!-- ===== БАНКЕТИ ===== -->
+    <section class="section" id="events">
+      <div class="container">
+        <div class="events">
+          <div class="events__text">
+            <p class="eyebrow">Банкети та дні народження</p>
+            <h2 class="section__title">Святкуйте — ми все приготуємо</h2>
+            <p class="section__lead">Організуємо день народження, хрестини, ювілей, випускний чи поминальний обід. Складемо меню під ваш бюджет і кількість гостей.</p>
+            <ul class="checklist">
+              <li>Меню під ваш бюджет — без переплат</li>
+              <li>Можна приносити свій торт</li>
+              <li>Святкове оформлення залу</li>
+              <li>Домашні страви, які люблять усі гості</li>
+            </ul>
+            <div class="hero__actions">
+              <a href="tel:+380630552192" class="btn btn--primary">📞 Забронювати</a>
+              <a href="viber://chat?number=%2B380630552192" class="btn btn--viber">💬 Обговорити у Viber</a>
+            </div>
+          </div>
+          <div class="events__card" aria-hidden="true">
+            <div class="party">
+              <span class="party__emoji">🎉</span>
+              <span class="party__emoji party__emoji--2">🎂</span>
+              <span class="party__emoji party__emoji--3">🥂</span>
+              <span class="party__emoji party__emoji--4">🎈</span>
+            </div>
+            <div class="party__caption">
+              <strong>Ваше свято</strong>
+              <span>у «Лимоні»</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ГОДИНИ РОБОТИ ===== -->
+    <section class="section section--tint" id="hours">
+      <div class="container hours">
+        <div>
+          <p class="eyebrow">Години роботи</p>
+          <h2 class="section__title">Чекаємо щодня</h2>
+          <p class="section__lead">Без вихідних — і в будні, і на вихідних.</p>
+        </div>
+        <div class="hours__card">
+          <div class="hours__big">11:00 <span>–</span> 19:00</div>
+          <ul class="week" id="week">
+            <li data-day="1">Пн</li><li data-day="2">Вт</li><li data-day="3">Ср</li><li data-day="4">Чт</li><li data-day="5">Пт</li><li data-day="6">Сб</li><li data-day="0">Нд</li>
+          </ul>
+          <p class="hours__now" id="hours-now">Щодня, без вихідних</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== АДРЕСА ТА КАРТА ===== -->
+    <section class="section" id="map">
+      <div class="container">
+        <p class="eyebrow">Як нас знайти</p>
+        <h2 class="section__title">Сумський шлях, 188, Дергачі</h2>
+        <div class="map">
+          <iframe
+            title="Кафе «Лимон» на карті"
+            src="https://www.google.com/maps?q=%D0%A1%D1%83%D0%BC%D1%81%D1%8C%D0%BA%D0%B8%D0%B9+%D1%88%D0%BB%D1%8F%D1%85+188,+%D0%94%D0%B5%D1%80%D0%B3%D0%B0%D1%87%D1%96,+%D0%A5%D0%B0%D1%80%D0%BA%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B0+%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C&hl=uk&z=16&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+        <a class="btn btn--ghost map__link" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/dir/?api=1&destination=%D0%A1%D1%83%D0%BC%D1%81%D1%8C%D0%BA%D0%B8%D0%B9+%D1%88%D0%BB%D1%8F%D1%85+188,+%D0%94%D0%B5%D1%80%D0%B3%D0%B0%D1%87%D1%96">🧭 Прокласти маршрут</a>
+      </div>
+    </section>
+
+    <!-- ===== КОНТАКТИ ===== -->
+    <section class="section section--lemon" id="contacts">
+      <div class="container">
+        <p class="eyebrow eyebrow--dark">Контакти</p>
+        <h2 class="section__title">Зателефонуйте або напишіть</h2>
+        <div class="contacts">
+          <a class="contact" href="tel:+380630552192">
+            <span class="contact__icon">📞</span>
+            <span><small>Телефон</small><strong>+380 63 055 2192</strong></span>
+          </a>
+          <a class="contact" href="viber://chat?number=%2B380630552192">
+            <span class="contact__icon">💬</span>
+            <span><small>Viber</small><strong>Написати в чат</strong></span>
+          </a>
+          <div class="contact">
+            <span class="contact__icon">📍</span>
+            <span><small>Адреса</small><strong>Сумський шлях, 188, Дергачі</strong></span>
+          </div>
+          <div class="contact">
+            <span class="contact__icon">🕚</span>
+            <span><small>Працюємо</small><strong>Щодня 11:00–19:00</strong></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>🍋 Кафе «Лимон» · Дергачі, Харківська обл.</span>
+      <span>© <span id="year">2026</span></span>
+    </div>
+  </footer>
+
+  <!-- Плаваюча кнопка дзвінка для мобільних -->
+  <div class="callbar" id="callbar">
+    <a href="tel:+380630552192" class="btn btn--primary">📞 Подзвонити</a>
+    <a href="viber://chat?number=%2B380630552192" class="btn btn--viber">💬 Viber</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
